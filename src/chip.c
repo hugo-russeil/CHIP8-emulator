@@ -7,8 +7,8 @@
 *                         Includes                         *
 ***********************************************************/
 #include <stdio.h>
-#include <stdlib.h>
 #include <string.h>
+
 #include "chip.h"
 #include "display.h"
 #include "fontset.h"

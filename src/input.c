@@ -3,8 +3,8 @@
  * @brief Implements input handling for the emulator.
  */
 
-#include "input.h"
 #include <SDL2/SDL.h>
+#include "input.h"
 
 uint8_t input[16] = {0};
 

@@ -7,11 +7,6 @@
 *                         Includes                         *
 ***********************************************************/
 #include <stdio.h>
-#include <stdlib.h>
-#include <stdbool.h>
-#include <unistd.h>
-#include <signal.h>
-#include <time.h>
 
 #include "chip.h"
 #include "display.h"
