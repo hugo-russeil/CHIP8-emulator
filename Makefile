@@ -48,7 +48,7 @@ DEBUG_FLAGS = -g3 -O0 -fno-omit-frame-pointer
 CFLAGS = $(INCLUDES) $(shell sdl2-config --cflags) -std=$(CSTD)
 
 # ---- Link flags ----
-LDFLAGS = $(shell sdl2-config --libs)
+LDFLAGS = $(shell sdl2-config --libs) -lncurses
 
 # ============================================================
 # Targets

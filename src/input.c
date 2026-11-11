@@ -6,6 +6,7 @@
 #include <SDL2/SDL.h>
 #include "input.h"
 
+int quit = 0;
 uint8_t input[16] = {0};
 
 void get_input(void) {
@@ -18,7 +19,7 @@ void get_input(void) {
 
                 switch (event.key.keysym.sym) {
                     case SDLK_ESCAPE:
-                        exit(0);
+                        quit = 1;
                     case SDLK_0: 
                         input[0] = 1;
                     break;

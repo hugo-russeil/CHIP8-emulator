@@ -10,6 +10,7 @@
 #include <string.h>
 
 #include "chip.h"
+#include "debug.h"
 #include "display.h"
 #include "fontset.h"
 #include "input.h"
@@ -18,11 +19,6 @@
 /***********************************************************
 *                    Helper definitions                    *
 ***********************************************************/
-
-static void dump(const unsigned char *buf, size_t len, FILE *out) {
-    fwrite(buf, 1, len, out);
-    fclose(out);
-}
 
 static void bail(chip8 *chip, uint16_t opcode) {
     printf("Error encountered at address 0x%04x:\n", chip->pc);
@@ -362,7 +358,7 @@ void run_cycle(chip8 *chip) {
     if(chip->dt > 0) chip->dt--;
 
     if(chip->st > 0) {
-        beep();
+        chip_beep();
         chip->st--;
     }
 
