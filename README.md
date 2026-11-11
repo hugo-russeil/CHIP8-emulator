@@ -4,7 +4,7 @@ CHIP-8 Virtual Machine, written in C.
 
 ## Description
 
-This is a basic, unpretentious implementation of a CHIP-8 VM. It is based upon the description made of the machine on Wikipedia, and implements this whole spec, apart from opcode `0NNN`, for the reason that this program is not intended to run on a COSMAC VIP. This program is a work in progress, and currently provides no extra features beyond running ch8 ROMs.
+This is a basic, unpretentious implementation of a CHIP-8 VM. It is based upon the description made of the machine on Wikipedia, and implements this whole spec, apart from opcode `0NNN`, for the reason that this program is not intended to run on a COSMAC VIP. This program can run CHIP-8 ROMs, and provides rudimentary monitoring of the chip's internal memory through the terminal.
 
 ## Getting Started
 
